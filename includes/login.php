@@ -1,6 +1,6 @@
 <?php
 session_start();
-include 'includes/db.php';
+include '../includes/db.php';
 
 $error = "";
 
@@ -20,7 +20,7 @@ if(isset($_POST['login'])){
         if($password == $row['password']){
 
             $_SESSION['username'] = $row['username'];
-            header("Location: includes/dashboard.php");
+            header("Location: ../includes/dashboard.php");
             exit();
 
         }else{
@@ -42,7 +42,7 @@ if(isset($_POST['login'])){
     <title>Login | Student Management System</title>
 
     <!-- CSS -->
-    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="../css/login.css">
 
     <!-- Font Awesome -->
     <link rel="stylesheet"

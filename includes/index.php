@@ -6,7 +6,7 @@
     <title>Student Management System</title>
 
     <!-- CSS -->
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="../css/style.css">
 
     <!-- Font Awesome -->
     <link rel="stylesheet"
@@ -32,7 +32,7 @@
                 <li><a href="#">About</a></li>
 
                 <li>
-                    <a href="includes/login.php" class="nav-btn">
+                    <a href="../includes/login.php" class="nav-btn">
                         Login
                     </a>
                 </li>

@@ -6,7 +6,7 @@ if(!isset($_SESSION['username'])){
     exit();
 }
 
-include 'includes/db.php';
+include '../includes/db.php';
 
 $students = mysqli_query($conn, "SELECT * FROM students");
 
@@ -21,7 +21,7 @@ $total_students = mysqli_num_rows($students);
 
 <title>Dashboard</title>
 
-<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="../css/dashboard.css">
 
 <link rel="stylesheet"
 href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -70,7 +70,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
             </li>
 
             <li>
-                <a href="logout.php">
+                <a href="../logout.php">
                     <i class="fa-solid fa-right-from-bracket"></i>
                     Logout
                 </a>
